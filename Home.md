@@ -1,4 +1,4 @@
-# video with transparent image overlay
+## what is this
 
 you put a video on the page.
 then you position an image over it. z-index of image > z-index of video
